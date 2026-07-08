@@ -1,0 +1,291 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+
+const problems = [
+  'Documentos perdidos entre carpetas, chats y versiones antiguas.',
+  'Procesos críticos que viven en la cabeza de personas clave.',
+  'Equipos preguntando lo mismo porque no existe una fuente confiable.',
+  'Manuales desactualizados que nadie sabe si siguen vigentes.',
+  'Pérdida de conocimiento interno cuando una persona cambia de rol.',
+  'IA sin contexto empresarial real para responder con precisión.',
+];
+
+const features = [
+  'Base de conocimiento empresarial organizada por áreas, procesos y temas.',
+  'Asistentes de IA con contexto interno para responder preguntas operativas.',
+  'Documentos convertidos en manuales, SOPs, tareas y flujos accionables.',
+  'Módulos preparados para evolucionar hacia integraciones reales.',
+];
+
+const benefits = [
+  'Menos dependencia de personas clave.',
+  'Menos tiempo perdido buscando información.',
+  'Respuestas más consistentes para todo el equipo.',
+  'Una operación más clara para seguir creciendo.',
+];
+
+const useCases = [
+  'Onboarding y capacitación de colaboradores.',
+  'Operaciones internas y soporte al equipo.',
+  'Centralización de manuales, políticas y procedimientos.',
+  'Consultas frecuentes sobre procesos, servicios y criterios.',
+];
+
+const method = [
+  ['01', 'Centraliza', 'Reúne documentos, procesos, metodologías y criterios en una base de conocimiento empresarial.'],
+  ['02', 'Organiza', 'Estructura el conocimiento para que tenga contexto, jerarquía y relación con la operación.'],
+  ['03', 'Pregunta', 'Consulta el conocimiento con asistentes de IA preparados para responder con contexto interno.'],
+  ['04', 'Ejecuta', 'Convierte información en manuales, SOPs, tareas y flujos listos para operar.'],
+];
+
+const faq = [
+  ['¿Qué es getSode?', 'Es el cerebro digital de tu empresa: ordena conocimiento, documentos y procesos en un sistema impulsado por IA.'],
+  ['¿Qué problema resuelve?', 'Reduce la dispersión de información y la dependencia de personas clave para responder y operar.'],
+  ['¿Ya tiene integraciones?', 'Esta versión es solo visual. Las integraciones se definirán en una etapa posterior.'],
+  ['¿Puedo pedir una demo o presentación?', 'Sí, la landing deja preparados los espacios para activar ese flujo más adelante.'],
+];
+---
+
+<BaseLayout>
+  <main class="page-shell">
+    <header class="topbar container">
+      <a class="brand" href="#hero" aria-label="getSode inicio">
+        <img src="/logo.svg" alt="getSode" width="32" height="32" />
+        <span>getSode</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#problema">Problema</a>
+        <a href="#solucion">Solución</a>
+        <a href="#como-funciona">Método</a>
+        <a href="#funciones">Funciones</a>
+        <a class="nav-cta" href="#acceso">Acceso anticipado</a>
+      </nav>
+    </header>
+
+    <section class="hero container" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>Insight OS</span> para empresas con IA</p>
+        <h1>El cerebro digital que ordena el conocimiento de tu empresa con IA.</h1>
+        <p class="lead">
+          getSode convierte documentos dispersos, procesos internos y conocimiento operativo en respuestas claras, manuales, tareas y flujos listos para ejecutar.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#acceso">Acceso anticipado</a>
+          <a class="btn secondary" href="#como-funciona">Ver cómo funciona</a>
+        </div>
+        <ul class="hero-points">
+          <li>Documentos con contexto</li>
+          <li>Procesos consultables</li>
+          <li>IA conectada al negocio</li>
+        </ul>
+      </div>
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-glow"></div>
+        <img class="hero-art" src="/hero-dashboard.svg" alt="Mockup conceptual de getSode con paneles de conocimiento, procesos y respuestas" width="1200" height="900" />
+        <div class="concept-shell">
+          <div class="concept-header">
+            <span class="concept-chip">Vista conceptual</span>
+            <strong>Knowledge operating system</strong>
+          </div>
+          <div class="concept-chat card">
+            <div class="chat-row chat-row--question">
+              <span class="chat-tag">Pregunta</span>
+              <p>¿Cuál es el proceso vigente para alta de proveedores?</p>
+            </div>
+            <div class="chat-row chat-row--answer">
+              <span class="chat-tag alt">Respuesta</span>
+              <p>Manual actualizado, responsables, pasos de aprobación y tareas sugeridas.</p>
+            </div>
+          </div>
+          <div class="concept-metrics">
+            <div class="metric-card">
+              <span>Documentos</span>
+              <strong>unificados</strong>
+            </div>
+            <div class="metric-card alt">
+              <span>Decisiones</span>
+              <strong>más claras</strong>
+            </div>
+          </div>
+          <div class="concept-map" aria-label="Mapa conceptual de getSode">
+            <span class="concept-node">Documentos</span>
+            <span class="concept-node">Procesos</span>
+            <span class="concept-node">Manuales</span>
+            <span class="concept-node">Respuestas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signal-strip container" aria-label="Capacidades principales de getSode">
+      <article class="signal-card">
+        <span>01</span>
+        <strong>Ordena</strong>
+        <p>Centraliza documentos, procesos y metodologías.</p>
+      </article>
+      <article class="signal-card featured">
+        <span>02</span>
+        <strong>Responde</strong>
+        <p>Consulta el conocimiento de tu empresa con asistentes de IA.</p>
+      </article>
+      <article class="signal-card">
+        <span>03</span>
+        <strong>Escala</strong>
+        <p>Convierte información en manuales, SOPs, tareas y flujos.</p>
+      </article>
+    </section>
+
+    <section class="container section editorial-split" id="problema">
+      <div class="section-heading">
+        <p class="eyebrow">Problema</p>
+        <h2>Tu empresa ya tiene el conocimiento. El problema es que está disperso.</h2>
+        <p class="section-copy">La operación no falla por falta de información. Falla porque la información vive en demasiados lugares, formatos y personas.</p>
+      </div>
+      <div class="problem-grid">
+        {problems.map((problem, index) => (
+          <article class={`system-module ${index === 1 ? 'accent-module' : ''}`}>
+            <span>{String(index + 1).padStart(2, '0')}</span>
+            <p>{problem}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="container section solution-section" id="solucion">
+      <div class="solution-copy">
+        <p class="eyebrow">Solución</p>
+        <h2>getSode convierte el caos operativo en un sistema de conocimiento inteligente.</h2>
+        <p class="section-copy">Funciona como una capa modular sobre el conocimiento empresarial: conecta documentos, procesos, manuales y criterios para convertirlos en respuestas y flujos de trabajo.</p>
+      </div>
+      <div class="solution-visual card" aria-hidden="true">
+        <img class="section-art" src="/knowledge-network.svg" alt="Red conceptual de conocimiento con nodos conectados" width="1200" height="700" />
+      </div>
+    </section>
+
+    <section class="container section" id="como-funciona">
+      <div class="section-heading wide-heading">
+        <p class="eyebrow">Cómo funciona</p>
+        <h2>Una metodología simple para pasar de información dispersa a ejecución.</h2>
+      </div>
+      <div class="method-grid">
+        {method.map(([number, title, description]) => (
+          <article class="method-step">
+            <span>{number}</span>
+            <strong>{title}</strong>
+            <p>{description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="container section" id="funciones">
+      <div class="section-heading">
+        <p class="eyebrow">Funciones principales</p>
+        <h2>Módulos de sistema para ordenar, consultar y ejecutar.</h2>
+        <p class="section-copy">La landing mantiene esta etapa como visual y conceptual, sin simular integraciones reales.</p>
+      </div>
+      <div class="module-grid">
+        {features.map((feature, index) => (
+          <article class={`system-module ${index === 2 ? 'accent-module' : ''}`}>
+            <span>{String(index + 1).padStart(2, '0')}</span>
+            <p>{feature}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="container section" id="casos">
+      <div class="section-heading">
+        <p class="eyebrow">Casos de uso</p>
+        <h2>Áreas donde el conocimiento repetido se puede convertir en sistema.</h2>
+      </div>
+      <div class="case-list">
+        {useCases.map((useCase) => <article class="case-item"><p>{useCase}</p></article>)}
+      </div>
+    </section>
+
+    <section class="container section" id="implementacion">
+      <div class="section-heading">
+        <p class="eyebrow">Implementación empresarial</p>
+        <h2>Arranque empresarial sin sobrediseñar la primera versión.</h2>
+        <p class="section-copy">Primero se ordena el conocimiento prioritario. Después se define qué debe integrarse y qué puede operar como base visual o manual.</p>
+      </div>
+      <div class="implementation-grid">
+        <div class="method-step"><span>01</span><strong>Diagnóstico</strong><p>Identificar qué conocimiento, procesos y documentos son prioritarios.</p></div>
+        <div class="method-step"><span>02</span><strong>Puesta en orden</strong><p>Definir la estructura base para el primer uso interno.</p></div>
+        <div class="method-step"><span>03</span><strong>Escalado</strong><p>Extender el sistema a más áreas y casos de uso cuando el modelo funcione.</p></div>
+      </div>
+    </section>
+
+    <section class="container section" id="acceso">
+      <div class="section-heading">
+        <p class="eyebrow">Acceso anticipado</p>
+        <h2>Deja una necesidad concreta para evaluar el encaje.</h2>
+      </div>
+      <div class="access-grid">
+        <form class="card form-card" method="post" onsubmit="return false;">
+          <label>
+            <span>Nombre</span>
+            <input type="text" name="name" placeholder="Tu nombre" />
+          </label>
+          <label>
+            <span>Empresa</span>
+            <input type="text" name="company" placeholder="Nombre de la empresa" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="correo@empresa.com" />
+          </label>
+          <label>
+            <span>Mensaje o necesidad principal</span>
+            <textarea name="message" rows="4" placeholder="Cuéntanos qué necesitas"></textarea>
+          </label>
+          <button class="btn primary" type="submit">Enviar interés</button>
+          <p class="fineprint">Este formulario es visual por ahora. No envía datos todavía.</p>
+        </form>
+        <div class="stacked-actions">
+          <div class="card action-card placeholder-card">
+            <span class="placeholder-badge">Próximamente</span>
+            <strong>WhatsApp</strong>
+            <p>Canal comercial reservado para activación futura.</p>
+            <button class="btn secondary placeholder-btn" type="button" disabled aria-disabled="true">WhatsApp próximamente</button>
+          </div>
+          <div class="card action-card placeholder-card">
+            <span class="placeholder-badge">Próximamente</span>
+            <strong>Presentación comercial</strong>
+            <p>CTA visual preparado para una descarga real más adelante.</p>
+            <button class="btn secondary placeholder-btn" type="button" disabled aria-disabled="true">Descarga próximamente</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2>Dudas comunes antes de dar el siguiente paso.</h2>
+      </div>
+      <div class="faq-list">
+        {faq.map(([question, answer]) => (
+          <details class="card">
+            <summary>{question}</summary>
+            <p>{answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="container section cta-final">
+      <div class="card final-card">
+        <p class="eyebrow">CTA final</p>
+        <h2>Convierte documentos dispersos en respuestas que sí se usan.</h2>
+        <p>getSode está preparado para ordenar conocimiento empresarial, reducir dependencia de personas clave y dar más claridad a la operación.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#acceso">Pedir acceso anticipado</a>
+          <a class="btn secondary" href="#hero">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

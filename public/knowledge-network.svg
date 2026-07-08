@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="grid" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D4FF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#5BBCFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="36" fill="#06101F"/>
+  <rect x="32" y="32" width="1136" height="636" rx="28" fill="#081023" stroke="#244A7C"/>
+  <g opacity="0.4">
+    <path d="M80 120H1120M80 210H1120M80 300H1120M80 390H1120M80 480H1120M80 570H1120" stroke="url(#grid)"/>
+    <path d="M180 80V620M360 80V620M540 80V620M720 80V620M900 80V620M1080 80V620" stroke="url(#grid)"/>
+  </g>
+  <circle cx="600" cy="350" r="74" fill="#00D4FF" fill-opacity="0.14"/>
+  <circle cx="600" cy="350" r="48" fill="#0D1830" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="3"/>
+  <text x="600" y="345" text-anchor="middle" fill="#E8F0FF" font-size="28" font-family="Inter, Arial, sans-serif" font-weight="700">getSode</text>
+  <text x="600" y="372" text-anchor="middle" fill="#9BB0D0" font-size="14" font-family="Inter, Arial, sans-serif">cerebro digital</text>
+
+  <g stroke="#5BBCFF" stroke-opacity="0.55" stroke-width="3">
+    <path d="M600 350L340 180"/>
+    <path d="M600 350L860 180"/>
+    <path d="M600 350L280 520"/>
+    <path d="M600 350L920 500"/>
+    <path d="M600 350L600 120"/>
+    <path d="M600 350L600 580"/>
+  </g>
+
+  <g>
+    <rect x="246" y="138" width="188" height="90" rx="22" fill="#0D1830" stroke="#2C5E95"/>
+    <text x="340" y="174" text-anchor="middle" fill="#E8F0FF" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Documentos</text>
+    <text x="340" y="200" text-anchor="middle" fill="#9BB0D0" font-size="14" font-family="Inter, Arial, sans-serif">manuales, políticas</text>
+
+    <rect x="766" y="138" width="188" height="90" rx="22" fill="#0D1830" stroke="#2C5E95"/>
+    <text x="860" y="174" text-anchor="middle" fill="#E8F0FF" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Procesos</text>
+    <text x="860" y="200" text-anchor="middle" fill="#9BB0D0" font-size="14" font-family="Inter, Arial, sans-serif">criterios, flujos</text>
+
+    <rect x="170" y="478" width="220" height="94" rx="22" fill="#0D1830" stroke="#2C5E95"/>
+    <text x="280" y="516" text-anchor="middle" fill="#E8F0FF" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Respuestas</text>
+    <text x="280" y="542" text-anchor="middle" fill="#9BB0D0" font-size="14" font-family="Inter, Arial, sans-serif">rápidas y con contexto</text>
+
+    <rect x="810" y="470" width="220" height="110" rx="22" fill="#0D1830" stroke="#2C5E95"/>
+    <text x="920" y="508" text-anchor="middle" fill="#E8F0FF" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Decisiones</text>
+    <text x="920" y="534" text-anchor="middle" fill="#9BB0D0" font-size="14" font-family="Inter, Arial, sans-serif">más claras</text>
+
+    <rect x="512" y="96" width="176" height="74" rx="20" fill="#0D1830" stroke="#2C5E95"/>
+    <text x="600" y="132" text-anchor="middle" fill="#E8F0FF" font-size="20" font-family="Inter, Arial, sans-serif" font-weight="700">Conocimiento</text>
+    <text x="600" y="154" text-anchor="middle" fill="#9BB0D0" font-size="13" font-family="Inter, Arial, sans-serif">centralizado</text>
+
+    <rect x="510" y="556" width="180" height="74" rx="20" fill="#0D1830" stroke="#2C5E95"/>
+    <text x="600" y="592" text-anchor="middle" fill="#E8F0FF" font-size="20" font-family="Inter, Arial, sans-serif" font-weight="700">Operación</text>
+    <text x="600" y="614" text-anchor="middle" fill="#9BB0D0" font-size="13" font-family="Inter, Arial, sans-serif">más ordenada</text>
+  </g>
+
+  <circle cx="340" cy="180" r="10" fill="#00D4FF"/>
+  <circle cx="860" cy="180" r="10" fill="#00D4FF"/>
+  <circle cx="280" cy="524" r="10" fill="#5BBCFF"/>
+  <circle cx="920" cy="524" r="10" fill="#5BBCFF"/>
+  <circle cx="600" cy="120" r="10" fill="#00D4FF"/>
+  <circle cx="600" cy="580" r="10" fill="#5BBCFF"/>
+</svg>
