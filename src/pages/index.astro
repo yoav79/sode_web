@@ -45,6 +45,8 @@ const faq = [
   ['¿Ya tiene integraciones?', 'Esta versión es solo visual. Las integraciones se definirán en una etapa posterior.'],
   ['¿Puedo pedir una demo o presentación?', 'Sí, la landing deja preparados los espacios para activar ese flujo más adelante.'],
 ];
+
+const WHATSAPP_URL = 'PENDIENTE_REEMPLAZAR_POR_URL_REAL_DE_WHATSAPP';
 ---
 
 <BaseLayout>
@@ -52,7 +54,7 @@ const faq = [
     <header class="topbar container">
       <a class="brand" href="#hero" aria-label="getSode inicio">
         <img src="/logo.svg" alt="getSode" width="32" height="32" />
-        <span>getSode</span>
+        <span class="brand-name" aria-label="getSode"><span class="brand-name__get" aria-hidden="true">get</span><span class="brand-name__sode" aria-hidden="true">Sode</span></span>
       </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="#problema">Problema</a>
@@ -64,56 +66,22 @@ const faq = [
     </header>
 
     <section class="hero container" id="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span>Insight OS</span> para empresas con IA</p>
-        <h1>El cerebro digital que ordena el conocimiento de tu empresa con IA.</h1>
-        <p class="lead">
-          getSode convierte documentos dispersos, procesos internos y conocimiento operativo en respuestas claras, manuales, tareas y flujos listos para ejecutar.
+      <div class="hero-copy hero-block hero-block--copy">
+        <p class="hero-kicker"><span>Insight OS</span> para empresas con IA</p>
+        <h1>Tu segundo cerebro empresarial</h1>
+        <p class="hero-lead">
+          <span class="brand-name" aria-label="getSode"><span class="brand-name__get" aria-hidden="true">get</span><span class="brand-name__sode" aria-hidden="true">Sode</span></span> organiza el conocimiento de tu negocio y permite consultarlo mediante preguntas para encontrar contexto, procesos y contenido operativo en un solo lugar.
         </p>
         <div class="hero-actions">
-          <a class="btn primary" href="#acceso">Acceso anticipado</a>
-          <a class="btn secondary" href="#como-funciona">Ver cómo funciona</a>
+          <a class="btn primary hero-cta" href={WHATSAPP_URL}>Contáctanos</a>
         </div>
-        <ul class="hero-points">
-          <li>Documentos con contexto</li>
-          <li>Procesos consultables</li>
-          <li>IA conectada al negocio</li>
-        </ul>
       </div>
-      <div class="hero-panel" aria-hidden="true">
+      <div class="hero-panel hero-block hero-block--visual" aria-hidden="true">
         <div class="panel-glow"></div>
-        <img class="hero-art" src="/hero-dashboard.svg" alt="Mockup conceptual de getSode con paneles de conocimiento, procesos y respuestas" width="1200" height="900" />
-        <div class="concept-shell">
-          <div class="concept-header">
-            <span class="concept-chip">Vista conceptual</span>
-            <strong>Knowledge operating system</strong>
-          </div>
-          <div class="concept-chat card">
-            <div class="chat-row chat-row--question">
-              <span class="chat-tag">Pregunta</span>
-              <p>¿Cuál es el proceso vigente para alta de proveedores?</p>
-            </div>
-            <div class="chat-row chat-row--answer">
-              <span class="chat-tag alt">Respuesta</span>
-              <p>Manual actualizado, responsables, pasos de aprobación y tareas sugeridas.</p>
-            </div>
-          </div>
-          <div class="concept-metrics">
-            <div class="metric-card">
-              <span>Documentos</span>
-              <strong>unificados</strong>
-            </div>
-            <div class="metric-card alt">
-              <span>Decisiones</span>
-              <strong>más claras</strong>
-            </div>
-          </div>
-          <div class="concept-map" aria-label="Mapa conceptual de getSode">
-            <span class="concept-node">Documentos</span>
-            <span class="concept-node">Procesos</span>
-            <span class="concept-node">Manuales</span>
-            <span class="concept-node">Respuestas</span>
-          </div>
+        <img class="hero-art" src="/brain.png" alt="Cerebro digital conceptual de getSode" width="1536" height="1024" />
+        <div class="hero-microcopy">
+          <span>Consulta guiada</span>
+          <strong>Conocimiento conectado y listo para preguntar</strong>
         </div>
       </div>
     </section>
@@ -127,7 +95,7 @@ const faq = [
       <article class="signal-card featured">
         <span>02</span>
         <strong>Responde</strong>
-        <p>Consulta el conocimiento de tu empresa con asistentes de IA.</p>
+        <p>Consulta el conocimiento de tu empresa con preguntas directas.</p>
       </article>
       <article class="signal-card">
         <span>03</span>
@@ -140,7 +108,7 @@ const faq = [
       <div class="section-heading">
         <p class="eyebrow">Problema</p>
         <h2>Tu empresa ya tiene el conocimiento. El problema es que está disperso.</h2>
-        <p class="section-copy">La operación no falla por falta de información. Falla porque la información vive en demasiados lugares, formatos y personas.</p>
+        <p class="section-copy">La operación no falla por falta de información. Falla porque el conocimiento vive desconectado en documentos, organigramas, políticas, funciones y personas.</p>
       </div>
       <div class="problem-grid">
         {problems.map((problem, index) => (
@@ -155,11 +123,15 @@ const faq = [
     <section class="container section solution-section" id="solucion">
       <div class="solution-copy">
         <p class="eyebrow">Solución</p>
-        <h2>getSode convierte el caos operativo en un sistema de conocimiento inteligente.</h2>
-        <p class="section-copy">Funciona como una capa modular sobre el conocimiento empresarial: conecta documentos, procesos, manuales y criterios para convertirlos en respuestas y flujos de trabajo.</p>
+        <h2>Conocimiento organizado, consultable y acompañado por <span class="brand-name" aria-label="getSode"><span class="brand-name__get" aria-hidden="true">get</span><span class="brand-name__sode" aria-hidden="true">Sode</span></span>.</h2>
+        <p class="section-copy">La plataforma ordena la información del negocio y el equipo de <span class="brand-name" aria-label="getSode"><span class="brand-name__get" aria-hidden="true">get</span><span class="brand-name__sode" aria-hidden="true">Sode</span></span> acompaña la implementación para que el sistema operativo empresarial quede conectado y usable.</p>
       </div>
-      <div class="solution-visual card" aria-hidden="true">
+      <div class="solution-visual solution-visual--panel" aria-hidden="true">
         <img class="section-art" src="/knowledge-network.svg" alt="Red conceptual de conocimiento con nodos conectados" width="1200" height="700" />
+        <div class="solution-note">
+          <span>Plataforma + equipo</span>
+          <strong>Conocimiento conectado y listo para consultarse</strong>
+        </div>
       </div>
     </section>
 
@@ -269,8 +241,16 @@ const faq = [
       <div class="faq-list">
         {faq.map(([question, answer]) => (
           <details class="card">
-            <summary>{question}</summary>
-            <p>{answer}</p>
+            <summary>
+              {question === '¿Qué es getSode?' ? (
+                <>¿Qué es <span class="brand-name" aria-label="getSode"><span class="brand-name__get" aria-hidden="true">get</span><span class="brand-name__sode" aria-hidden="true">Sode</span></span>?</>
+              ) : question}
+            </summary>
+            <p>
+              {answer.startsWith('Es el cerebro digital de tu empresa') ? (
+                <>Es el cerebro digital de tu empresa: ordena conocimiento, documentos y procesos en un sistema impulsado por IA.</>
+              ) : answer}
+            </p>
           </details>
         ))}
       </div>
@@ -280,7 +260,7 @@ const faq = [
       <div class="card final-card">
         <p class="eyebrow">CTA final</p>
         <h2>Convierte documentos dispersos en respuestas que sí se usan.</h2>
-        <p>getSode está preparado para ordenar conocimiento empresarial, reducir dependencia de personas clave y dar más claridad a la operación.</p>
+        <p><span class="brand-name" aria-label="getSode"><span class="brand-name__get" aria-hidden="true">get</span><span class="brand-name__sode" aria-hidden="true">Sode</span></span> está preparado para ordenar conocimiento empresarial, reducir dependencia de personas clave y dar más claridad a la operación.</p>
         <div class="hero-actions">
           <a class="btn primary" href="#acceso">Pedir acceso anticipado</a>
           <a class="btn secondary" href="#hero">Volver al inicio</a>
